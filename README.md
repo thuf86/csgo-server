@@ -1,3 +1,17 @@
+# 🎮 CS:GO Server — Automação de servidores
+
+![Tecnologia](https://img.shields.io/badge/Tecnologia-CS%3AGO-blue) ![Contexto](https://img.shields.io/badge/Contexto-Bash-green) ![Resumo](https://img.shields.io/badge/Resumo-PT--BR-yellow)
+
+## 🎯 Visão geral
+
+Scripts Bash e configuração Docker para servidores CS:GO com Sourcemod e Metamod. A compatibilidade indicada na documentação original é histórica.
+
+> Apresentação complementar em português. A documentação original, seus créditos e referências estão preservados abaixo. Os procedimentos de instalação não foram revalidados nesta revisão documental.
+
+---
+
+## 📚 Documentação original
+
 ## CS:GO Server with Sourcemod (Bash installation & Docker image)
 Creating CS:GO server with skins, ws, gloves, knifes, !rank, !rs, etc. both with a bash file and using a docker file.  
 
